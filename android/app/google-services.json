@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1026767321252",
+    "project_id": "tally-lavalab-a62ee",
+    "storage_bucket": "tally-lavalab-a62ee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026767321252:android:48930e425e5d051d838e31",
+        "android_client_info": {
+          "package_name": "com.example.tally_app_lavalab"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026767321252-gihprm15fqe9gf24n2cooh4n65hrl1k7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKt0w59euGxPK8JDNv4HrbMt5U9p1XG7E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026767321252-gihprm15fqe9gf24n2cooh4n65hrl1k7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
